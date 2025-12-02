@@ -1,7 +1,24 @@
-# YourRegNo-Quiz3 (MAIN BRANCH)
+# Python Jenkins Pipeline Demo
 
-This main branch contains:
+This project demonstrates how to run a simple Python script using a Jenkins Multibranch Pipeline.
 
-- **Hello.java** → a simple Java program  
-- **Jenkinsfile** → instructions for Jenkins to compile & run the Java program  
-- **README.md** → explanation of this branch  
+## 📂 Files
+
+### `script.py`
+A simple Python program that asks for your name and prints a greeting message.
+
+### `Jenkinsfile`
+Defines the Jenkins pipeline:
+- Checks out the repository  
+- Verifies Python installation  
+- Executes `script.py`
+
+### `README.md`
+Documentation about the project setup and usage.
+
+---
+
+## 🚀 How to Run Locally
+
+```bash
+python script.py
